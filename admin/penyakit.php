@@ -92,7 +92,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST["simpan"])) {
 
             $pesan = "Data penyakit berhasil diperbarui!";
             $jenis_pesan = "success";
-
+            header("Location: penyait.php");
+            exit;
         } else {
 
             // Jika ID 0 berarti TAMBAH DATA
@@ -111,7 +112,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST["simpan"])) {
 
             $pesan = "Data penyakit berhasil ditambahkan!";
             $jenis_pesan = "success";
-
+            header("Location: penyakit.php");
+            exit;
         }
 
         // Kosongkan form setelah berhasil
