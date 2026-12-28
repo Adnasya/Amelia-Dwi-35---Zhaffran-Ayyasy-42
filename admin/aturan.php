@@ -68,7 +68,7 @@ if (isset($_GET["edit"])){
 
 //Data penyakit
 $penyakit = $koneksi->query(
-    "SELECT * FROM penyakit ORDER BY kode_penyakit"
+    "SELECT * FROM penyakit ORDER BY CAST(SUBSTRING(kode_penyakit, 2) AS UNSIGNED) ASC"
 )->fetchAll();
 
 //Data gejala
@@ -88,7 +88,7 @@ $data = $koneksi->query(
     FROM aturan a
     JOIN penyakit p ON p.id = a.penyakit_id
     JOIN gejala g ON g.id = a.gejala_id
-    ORDER BY p.kode_penyakit, g.kode_gejala"
+    ORDER BY CAST(SUBSTRING(p.kode_penyakit,2) AS UNSIGNED) ASC, g.kode_gejala ASC"
 )->fetchAll();
 
 ?>
@@ -186,7 +186,7 @@ $data = $koneksi->query(
             <td>
                 <a href="aturan.php?edit=<?= (int)$a["id"] ?>">Edit</a>
                 |
-                <a href="aturan.php?apus=<?= (int)$a["id"] ?>"
+                <a href="aturan.php?hapus=<?= (int)$a["id"] ?>"
                     onclick="return confirm('Yakin ingin menghapus aturan ini?')">Hapus</a>
             </td> 
         </tr>
@@ -197,7 +197,7 @@ $data = $koneksi->query(
 
 <script>
     function bukaModalAturan() {
-        document.getElemenById("modalAturan").classList.add("show");
+        document.getElementById("modalAturan").classList.add("show");
     }
     function tutupModalAturan() {
         document.getElementById("modalAturan").classList.remove("show");
