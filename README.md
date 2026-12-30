@@ -1,6 +1,6 @@
 # 🐐 Adnasya Farm — Sistem Pakar Diagnosis Penyakit Kambing
 
-Aplikasi web sistem pakar untuk membantu peternak melakukan diagnosis awal penyakit pada kambing menggunakan metode **Forward Chaining** dan **Certainty Factor (CF)** berbasis PHP & MySQL.
+Aplikasi web sistem pakar untuk membantu peternak melakukan diagnosis awal penyakit pada kambing menggunakan metode **Certainty Factor (CF)** berbasis PHP & MySQL.
 
 ---
 
@@ -22,8 +22,7 @@ Aplikasi web sistem pakar untuk membantu peternak melakukan diagnosis awal penya
 
 ## 🧠 Metode yang Digunakan
 
-1. **Forward Chaining** — mencocokkan fakta/gejala yang dipilih pengguna (`detail_konsultasi`) dengan tabel `aturan` untuk menemukan kandidat penyakit.
-2. **Certainty Factor (CF)** — menghitung tingkat keyakinan dari setiap kandidat penyakit:
+1. **Certainty Factor (CF)** — menghitung tingkat keyakinan dari setiap kandidat penyakit:
    - **CF Gejala:**
      `CF[H,E] = CF Pakar × CF User`
    - **CF Combine** *(jika lebih dari 1 gejala cocok pada penyakit yang sama)*:
@@ -83,11 +82,10 @@ Halaman Admin: http://localhost/spk-kambing/admin/
 Buat Akun Admin Baru: http://localhost/spk-kambing/admin/buat_admin.php
 
 👥 Penyusun
-Ikrima Zulfa Fahira — 2405101088
-
 Amelia Dwi Anasya — 2405101035
 
+Zhafran Ayyasy Rowina - 2405101042
 Dosen Pengampu: Yessi Yunitasari, S.Kom., M.Cs.
 
 📚 Referensi
-Fakhriyah, N. N., Bimantoro, F., & Wijaya, I. G. P. S. (2021). Sistem Pakar Diagnosis Penyakit pada Kambing dengan Metode Forward Chaining dan Certainty Factor. JTIKA, Vol. 3, No. 1, Maret 2021, hlm. 72–84. ISSN: 2657-0327.
+Fakhriyah, N. N., Bimantoro, F., & Wijaya, I. G. P. S. (2021). Sistem Pakar Diagnosis Penyakit pada Kambing dengan Metode Forward Chainingo dan Certainty Factor. JTIKA, Vol. 3, No. 1, Maret 2021, hlm. 72–84. ISSN: 2657-0327.
